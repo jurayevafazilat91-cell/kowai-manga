@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kowai Manga Uploader</title>
+<style>
+  body { font: 17px/1.6 system-ui, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; color: #111; }
+  h1 { font-size: 28px; margin-bottom: 4px; } .sub { color: #555; margin-top: 0; }
+  code { background: #f2f2f2; padding: 1px 5px; border-radius: 4px; }
+</style>
+</head>
+<body>
+<h1>Kowai Manga Uploader</h1>
+<p class="sub">A private, single-user publishing tool for the YouTube channel <a href="https://www.youtube.com/@kowaimanga">Kowai Manga</a>.</p>
+
+<h2>What it does</h2>
+<p>Kowai Manga publishes one short original horror-manga video a day. The channel owner runs this tool on their own computer. It prepares the day's video, sends it to the owner for review, and only after the owner approves it does it upload the video to the owner's own YouTube channel and schedule its publication.</p>
+
+<h2>How it uses the YouTube Data API</h2>
+<ul>
+  <li><code>videos.insert</code>: uploads the approved video with its title, description, tags, "not made for kids" setting and a scheduled publish time.</li>
+  <li><code>playlistItems.insert</code>: adds the video to the channel's own playlist.</li>
+</ul>
+<p>The tool acts only on the Kowai Manga channel, through the owner's own Google sign-in (OAuth 2.0). It does not read, collect or display data about other users or channels, and it is not offered to anyone else.</p>
+
+<h2>Policies</h2>
+<p><a href="privacy.html">Privacy Policy</a> · <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> · <a href="https://policies.google.com/privacy">Google Privacy Policy</a></p>
+<p>Contact: <a href="https://github.com/jurayevafazilat91-cell/kowai-manga/issues">open an issue on GitHub</a>.</p>
+</body>
+</html>
