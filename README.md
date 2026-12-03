@@ -4,5 +4,6 @@ Public description and privacy policy for the private, single-user tool that upl
 
 - Site: https://jurayevafazilat91-cell.github.io/kowai-manga/
 - Privacy policy: https://jurayevafazilat91-cell.github.io/kowai-manga/privacy.html
+- Terms of Service: https://jurayevafazilat91-cell.github.io/kowai-manga/terms.html
 
 The tool itself is not public.
